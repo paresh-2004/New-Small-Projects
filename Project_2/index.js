@@ -10,7 +10,6 @@
 
 //     let r = h + w;
 //     output.innerHTML = r;
-
 // });
 
 
